@@ -1,0 +1,34 @@
+{
+  "name": "@homidu/stripe-webhook-verifier",
+  "version": "0.1.0",
+  "description": "Verify Stripe webhook signatures in Next.js App Router route handlers.",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "stripe",
+    "webhook",
+    "nextjs",
+    "next",
+    "app-router",
+    "signature",
+    "verification"
+  ],
+  "peerDependencies": {
+    "stripe": ">=12"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "stripe": "^17.0.0",
+    "typescript": "^5.4.0"
+  }
+}
